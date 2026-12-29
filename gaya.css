@@ -82,12 +82,14 @@ p { max-width: 62ch; }
 .mekhanai figcaption { color: #fbdde1; }
 figure img { border-radius: 6px; }
 figcaption { margin-top: 10px; font-size: 15px; color: #dccbd6; }
-.ketua { background: var(--emas); color: var(--gelap); padding: clamp(26px, 3.4vw, 46px); border-radius: 6px; display: flex; flex-direction: column; justify-content: flex-end; }
+.ketua { background: var(--emas); color: var(--gelap); padding: clamp(22px, 3vw, 40px); border-radius: 6px; margin-top: clamp(20px, 2.4vw, 32px); display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(22px, 4vw, 56px); }
+.ketua > div { display: flex; flex-direction: column; }
+.ketua img { width: 100%; border-radius: 6px; }
 .tahun { font-size: clamp(76px, 11vw, 150px); font-weight: 700; line-height: .85; letter-spacing: -.05em; margin-bottom: auto; padding-bottom: 32px; }
 .ketua h3 { font-size: 36px; margin-bottom: 8px; }
-.jabatan li { padding: 24px 0; border-top: 1px solid #ffffff3d; }
-.jabatan li:last-child { border-bottom: 1px solid #ffffff3d; }
-.jabatan li p { color: #dccbd6; margin-top: 6px; }
+.peran-lain { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 clamp(24px, 3.4vw, 52px); margin-top: clamp(28px, 4vw, 48px); }
+.peran-lain li { padding: 24px 0; border-top: 1px solid #ffffff3d; }
+.peran-lain li p { color: #dccbd6; margin-top: 6px; }
 
 .semester { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3.4vw, 52px); }
 .semester h3 { color: var(--merah); padding-bottom: 14px; border-bottom: 4px solid var(--merah); }
@@ -111,7 +113,7 @@ footer h2 { margin-bottom: 14px; }
   .potret { order: -1; height: 420px; min-height: 0; object-position: 50% 45%; }
   .kain { height: 190px; }
   .sapaan { padding: 34px var(--tepi) 44px; }
-  .proyek, .proyek.utama, .jabatan, .semester { grid-template-columns: 1fr; }
+  .proyek, .proyek.utama, .jabatan, .ketua, .peran-lain, .semester { grid-template-columns: 1fr; }
   .mekhanai { grid-template-columns: 1fr 1fr; }
   .mekhanai > div { grid-column: 1 / -1; }
   .pita-atas { gap: 20px; }
