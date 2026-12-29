@@ -95,6 +95,7 @@ figcaption { margin-top: 10px; font-size: 15px; color: #dccbd6; }
 .semester h3 { color: var(--merah); padding-bottom: 14px; border-bottom: 4px solid var(--merah); }
 .semester article { padding: 22px 0 16px; border-bottom: 1px solid var(--garis); }
 .semester article p { margin-top: 8px; }
+.semester .erd { display: block; margin-bottom: 14px; border: 1px solid var(--garis); border-radius: 6px; overflow: hidden; }
 
 .bukti { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(28px, 5vw, 72px); }
 .bukti div { padding: 20px 0; border-top: 1px solid #ffffff4d; }
