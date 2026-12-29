@@ -59,7 +59,6 @@ p { max-width: 62ch; }
 .proyek { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 60px); align-items: center; }
 .proyek + .proyek { margin-top: clamp(48px, 6vw, 88px); }
 .proyek.utama { grid-template-columns: 1.55fr 1fr; }
-.proyek:nth-of-type(even) .gambar { order: 2; }
 .gambar { display: block; border: 1px solid var(--garis); border-radius: 6px; overflow: hidden; box-shadow: 0 18px 40px -22px #21101f80; }
 .ket { color: var(--redup); font-size: 16px; margin: 8px 0 16px; }
 .alat { font-weight: 600; font-size: 16px; margin-top: 16px; }
@@ -113,7 +112,6 @@ footer h2 { margin-bottom: 14px; }
   .kain { height: 190px; }
   .sapaan { padding: 34px var(--tepi) 44px; }
   .proyek, .proyek.utama, .jabatan, .semester { grid-template-columns: 1fr; }
-  .proyek:nth-of-type(even) .gambar { order: 0; }
   .mekhanai { grid-template-columns: 1fr 1fr; }
   .mekhanai > div { grid-column: 1 / -1; }
   .pita-atas { gap: 20px; }
